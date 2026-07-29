@@ -1,0 +1,2 @@
+# konkuritoUI
+Angular UI Library
